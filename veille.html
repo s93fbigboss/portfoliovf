@@ -684,73 +684,73 @@
             </div>
 
             <!-- ACTUALITES:START -->
-            <p class="news-live__updated">Dernière mise à jour : <time datetime="2026-11-26">jeudi 26 novembre 2026</time></p>
+            <p class="news-live__updated">Dernière mise à jour : <time datetime="2026-12-03">jeudi 3 décembre 2026</time></p>
             <div class="news-live__list">
+                <article class="news-live__card reveal">
+                    <div class="news-live__top">
+                        <span class="news-live__date">23 nov. 2026</span>
+                        <span class="news-live__target">PHP</span>
+                        <span class="news-live__status">Correctif publié</span>
+                    </div>
+                    <div class="news-live__body">
+                        <div class="news-live__meter"><span class="news-live__score" data-count-to="9.2">9.2</span><small>CVSS</small></div>
+                        <div>
+                            <p class="news-live__ref">CVE-2026-126714</p>
+                            <h3>phpAfterShell : la suite de PHP2Shell</h3>
+                            <p>Une nouvelle faille de PHP, surnommée phpAfterShell, touche les sessions stockées dans des fichiers : si l'écriture d'une session est interrompue, des restes de l'ancien fichier peuvent être relus et mener à l'exécution de code. Les versions qui corrigeaient PHP2Shell en octobre ne la corrigent pas. Aucune attaque réelle n'est signalée pour l'instant, mais une preuve de concept circule.</p>
+                            <p class="news-live__todo"><b>À faire :</b> Passer en PHP 8.2.36, 8.3.37, 8.4.28, 8.5.13 ou 8.6.0 (ou appliquer le correctif de sa distribution Linux).</p>
+                            <a href="https://socprime.com/blog/cve-2026-126714-phpaftershell-php-session-flaw-can-lead-to-remote-code-execution/" target="_blank" rel="noopener noreferrer" class="article-link">Source : SOC Prime ↗</a>
+                        </div>
+                    </div>
+                </article>
                 <article class="news-live__card news-live__card--hot reveal">
                     <div class="news-live__top">
-                        <span class="news-live__date">25 nov. 2026</span>
+                        <span class="news-live__date">1 déc. 2026</span>
+                        <span class="news-live__target">WordPress</span>
+                        <span class="news-live__status">Exploitée</span>
+                    </div>
+                    <div class="news-live__body">
+                        <div class="news-live__meter"><span class="news-live__score" data-count-to="9.8">9.8</span><small>CVSS</small></div>
+                        <div>
+                            <p class="news-live__ref">CVE-2026-125812</p>
+                            <h3>WP Rocket : une extension de cache détournée pour pirater des sites</h3>
+                            <p>L'extension de cache WP Rocket, utilisée par des millions de sites, vérifie mal les adresses envoyées à un point d'accès public. Sans compte, un attaquant peut forcer le site à télécharger puis enregistrer un fichier PHP piégé. Les attaques ont commencé le 25 novembre et sont devenues automatisées dès le lendemain.</p>
+                            <p class="news-live__todo"><b>À faire :</b> Mettre à jour en 3.24.2 ou plus, puis chercher dans wp-content des fichiers PHP suspects, car la mise à jour ne les supprime pas.</p>
+                            <a href="https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html" target="_blank" rel="noopener noreferrer" class="article-link">Source : The Hacker News ↗</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="news-live__card news-live__card--hot reveal">
+                    <div class="news-live__top">
+                        <span class="news-live__date">26 nov. 2026</span>
                         <span class="news-live__target">Drupal</span>
                         <span class="news-live__status">Exploitée</span>
                     </div>
                     <div class="news-live__body">
-                        <div class="news-live__meter"><span class="news-live__score" data-count-to="9.8">9.8</span><small>CVSS</small></div>
+                        <div class="news-live__meter"><span class="news-live__score news-live__score--na">—</span><small>CVSS</small></div>
                         <div>
-                            <p class="news-live__ref">CVE-2026-132165</p>
-                            <h3>Fail2Install : prise de contrôle de sites Drupal</h3>
-                            <p>Le programme d'installation de Drupal (install.php) peut croire qu'un site en production n'est pas encore installé. Un attaquant sans compte peut alors relancer l'installation, prendre la main sur le site ou exécuter du code. Corrigée le 18 novembre, la faille est exploitée depuis le lendemain et figure au catalogue des failles exploitées de la CISA.</p>
-                            <p class="news-live__todo"><b>À faire :</b> Mettre à jour le cœur de Drupal et bloquer l'accès à install.php une fois le site en ligne.</p>
-                            <a href="https://www.cyberattaque.org/fail2install-une-faille-critique-de-drupal-permet-aux-hackers-de-prendre-le-controle-des-sites-web/" target="_blank" rel="noopener noreferrer" class="article-link">Source : cyberattaque.org ↗</a>
+                            <p class="news-live__ref">CVE-2026-136716</p>
+                            <h3>Drupal : une deuxième faille dans le programme d'installation</h3>
+                            <p>Une semaine après Fail2Install, Drupal a corrigé une nouvelle faille de son installateur, qui touche les sites restés dans un état d'installation incomplet. Elle permet de prendre le contrôle du site. Le CERT-FR et Drupal confirment qu'elle est déjà exploitée, et la CISA l'a ajoutée à son catalogue.</p>
+                            <p class="news-live__todo"><b>À faire :</b> Passer en 11.4.14, 11.3.23 ou 10.6.23, lancer update.php, bloquer l'accès à l'installateur et surveiller le compte administrateur « user 1 ».</p>
+                            <a href="https://cybernecs.com/drupal-faille-install-136716/" target="_blank" rel="noopener noreferrer" class="article-link">Source : Cybernecs ↗</a>
                         </div>
                     </div>
                 </article>
                 <article class="news-live__card reveal">
                     <div class="news-live__top">
-                        <span class="news-live__date">22 nov. 2026</span>
-                        <span class="news-live__target">WordPress</span>
-                        <span class="news-live__status">Bloquée à temps</span>
+                        <span class="news-live__date">1 déc. 2026</span>
+                        <span class="news-live__target">Joomla</span>
+                        <span class="news-live__status">Correctif publié</span>
                     </div>
                     <div class="news-live__body">
-                        <div class="news-live__meter"><span class="news-live__score" data-count-to="9.8">9.8</span><small>CVSS</small></div>
+                        <div class="news-live__meter"><span class="news-live__score" data-count-to="9.4">9.4</span><small>CVSS</small></div>
                         <div>
-                            <p class="news-live__ref">CVE-2026-135202</p>
-                            <h3>Six extensions WordPress piégées par une porte dérobée</h3>
-                            <p>Le compte d'un éditeur d'extensions a été compromis et des mises à jour piégées ont été publiées pour six de ses extensions, installées sur environ 3 600 sites. L'équipe WordPress a détecté et bloqué ces versions avant leur diffusion. C'est une attaque de la chaîne d'approvisionnement : le danger vient d'une mise à jour, pas d'une erreur de code.</p>
-                            <p class="news-live__todo"><b>À faire :</b> Limiter le nombre d'extensions, surveiller leurs mises à jour et retirer celles qui sont fermées.</p>
-                            <a href="https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html" target="_blank" rel="noopener noreferrer" class="article-link">Source : The Hacker News ↗</a>
-                        </div>
-                    </div>
-                </article>
-                <article class="news-live__card reveal">
-                    <div class="news-live__top">
-                        <span class="news-live__date">19 nov. 2026</span>
-                        <span class="news-live__target">PHP</span>
-                        <span class="news-live__status">Correctifs publiés</span>
-                    </div>
-                    <div class="news-live__body">
-                        <div class="news-live__meter"><span class="news-live__score news-live__score--na">—</span><small>CVSS</small></div>
-                        <div>
-                            <p class="news-live__ref">Nouvelle alerte</p>
-                            <h3>PHP : nouvelle alerte sur toutes les versions maintenues</h3>
-                            <p>Un mois après PHP2Shell, l'équipe de PHP a annoncé le 18 novembre de nouvelles vulnérabilités touchant l'ensemble des versions encore maintenues, avec des correctifs publiés le 19 novembre. Mon cas d'étude principal continue donc d'évoluer.</p>
-                            <p class="news-live__todo"><b>À faire :</b> Vérifier la version de PHP de chaque serveur et appliquer les nouvelles versions corrigées.</p>
-                            <a href="https://www.cyberattaque.org/php-lance-une-nouvelle-alerte-critique-toutes-les-versions-maintenues-concernees-par-des-failles-de-securite/" target="_blank" rel="noopener noreferrer" class="article-link">Source : cyberattaque.org ↗</a>
-                        </div>
-                    </div>
-                </article>
-                <article class="news-live__card news-live__card--hot reveal">
-                    <div class="news-live__top">
-                        <span class="news-live__date">2 nov. 2026</span>
-                        <span class="news-live__target">WordPress</span>
-                        <span class="news-live__status">Exploitée</span>
-                    </div>
-                    <div class="news-live__body">
-                        <div class="news-live__meter"><span class="news-live__score news-live__score--na">—</span><small>CVSS</small></div>
-                        <div>
-                            <p class="news-live__ref">CVE-2026-102435</p>
-                            <h3>Une extension de formulaire qui ouvre la porte du serveur</h3>
-                            <p>L'extension Ultra Addons for Contact Form 7 (jusqu'à la version 3.5.54) vérifie mal les chemins de fichiers. Un attaquant peut supprimer un fichier clé de WordPress, ce qui remet le site en mode installation et lui permet d'en prendre le contrôle.</p>
-                            <p class="news-live__todo"><b>À faire :</b> Mettre à jour l'extension, ou la désactiver si aucun correctif n'est disponible.</p>
-                            <a href="https://thesmallbusinesscybersecurityguy.co.uk/blog/wordpress-router-vulnerabilities-uk-smb-november-2026-11-03/" target="_blank" rel="noopener noreferrer" class="article-link">Source : The Small Business Cybersecurity Guy ↗</a>
+                            <p class="news-live__ref">CVE-2026-133347</p>
+                            <h3>Joomla : une faille présente depuis la version 1.5</h3>
+                            <p>Joomla a publié une mise à jour d'urgence pour une faille du cache de fichiers, présente dans le code depuis la version 1.5. Elle permet d'injecter des objets PHP et, au final, d'exécuter du code, mais l'attaquant doit déjà disposer d'un compte avec des droits élevés. Aucune exploitation n'est signalée pour le moment.</p>
+                            <p class="news-live__todo"><b>À faire :</b> Mettre à jour en Joomla 5.4.12 ou 6.2.2 ; sur une ancienne version, changer le gestionnaire de cache « File » pour un autre.</p>
+                            <a href="https://www.cyberkendra.com/2026/11/joomla-schedules-critical-security-release-for-5-4-and-6-2-on-december-1.html" target="_blank" rel="noopener noreferrer" class="article-link">Source : Cyber Kendra ↗</a>
                         </div>
                     </div>
                 </article>
