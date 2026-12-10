@@ -684,73 +684,56 @@
             </div>
 
             <!-- ACTUALITES:START -->
-            <p class="news-live__updated">Dernière mise à jour : <time datetime="2026-12-03">jeudi 3 décembre 2026</time></p>
+            <p class="news-live__updated">Dernière mise à jour : <time datetime="2026-12-10">jeudi 10 décembre 2026</time></p>
             <div class="news-live__list">
-                <article class="news-live__card reveal">
-                    <div class="news-live__top">
-                        <span class="news-live__date">23 nov. 2026</span>
-                        <span class="news-live__target">PHP</span>
-                        <span class="news-live__status">Correctif publié</span>
-                    </div>
-                    <div class="news-live__body">
-                        <div class="news-live__meter"><span class="news-live__score" data-count-to="9.2">9.2</span><small>CVSS</small></div>
-                        <div>
-                            <p class="news-live__ref">CVE-2026-126714</p>
-                            <h3>phpAfterShell : la suite de PHP2Shell</h3>
-                            <p>Une nouvelle faille de PHP, surnommée phpAfterShell, touche les sessions stockées dans des fichiers : si l'écriture d'une session est interrompue, des restes de l'ancien fichier peuvent être relus et mener à l'exécution de code. Les versions qui corrigeaient PHP2Shell en octobre ne la corrigent pas. Aucune attaque réelle n'est signalée pour l'instant, mais une preuve de concept circule.</p>
-                            <p class="news-live__todo"><b>À faire :</b> Passer en PHP 8.2.36, 8.3.37, 8.4.28, 8.5.13 ou 8.6.0 (ou appliquer le correctif de sa distribution Linux).</p>
-                            <a href="https://socprime.com/blog/cve-2026-126714-phpaftershell-php-session-flaw-can-lead-to-remote-code-execution/" target="_blank" rel="noopener noreferrer" class="article-link">Source : SOC Prime ↗</a>
-                        </div>
-                    </div>
-                </article>
                 <article class="news-live__card news-live__card--hot reveal">
                     <div class="news-live__top">
-                        <span class="news-live__date">1 déc. 2026</span>
+                        <span class="news-live__date">9 déc. 2026</span>
                         <span class="news-live__target">WordPress</span>
-                        <span class="news-live__status">Exploitée</span>
-                    </div>
-                    <div class="news-live__body">
-                        <div class="news-live__meter"><span class="news-live__score" data-count-to="9.8">9.8</span><small>CVSS</small></div>
-                        <div>
-                            <p class="news-live__ref">CVE-2026-125812</p>
-                            <h3>WP Rocket : une extension de cache détournée pour pirater des sites</h3>
-                            <p>L'extension de cache WP Rocket, utilisée par des millions de sites, vérifie mal les adresses envoyées à un point d'accès public. Sans compte, un attaquant peut forcer le site à télécharger puis enregistrer un fichier PHP piégé. Les attaques ont commencé le 25 novembre et sont devenues automatisées dès le lendemain.</p>
-                            <p class="news-live__todo"><b>À faire :</b> Mettre à jour en 3.24.2 ou plus, puis chercher dans wp-content des fichiers PHP suspects, car la mise à jour ne les supprime pas.</p>
-                            <a href="https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html" target="_blank" rel="noopener noreferrer" class="article-link">Source : The Hacker News ↗</a>
-                        </div>
-                    </div>
-                </article>
-                <article class="news-live__card news-live__card--hot reveal">
-                    <div class="news-live__top">
-                        <span class="news-live__date">26 nov. 2026</span>
-                        <span class="news-live__target">Drupal</span>
                         <span class="news-live__status">Exploitée</span>
                     </div>
                     <div class="news-live__body">
                         <div class="news-live__meter"><span class="news-live__score news-live__score--na">—</span><small>CVSS</small></div>
                         <div>
-                            <p class="news-live__ref">CVE-2026-136716</p>
-                            <h3>Drupal : une deuxième faille dans le programme d'installation</h3>
-                            <p>Une semaine après Fail2Install, Drupal a corrigé une nouvelle faille de son installateur, qui touche les sites restés dans un état d'installation incomplet. Elle permet de prendre le contrôle du site. Le CERT-FR et Drupal confirment qu'elle est déjà exploitée, et la CISA l'a ajoutée à son catalogue.</p>
-                            <p class="news-live__todo"><b>À faire :</b> Passer en 11.4.14, 11.3.23 ou 10.6.23, lancer update.php, bloquer l'accès à l'installateur et surveiller le compte administrateur « user 1 ».</p>
-                            <a href="https://cybernecs.com/drupal-faille-install-136716/" target="_blank" rel="noopener noreferrer" class="article-link">Source : Cybernecs ↗</a>
+                            <p class="news-live__ref">CVE non attribuée</p>
+                            <h3>Kubio et 7 extensions : des comptes admin cachés via les notifications</h3>
+                            <p>Des pirates ont piégé le flux de notifications utilisé par huit extensions WordPress liées à ExtendThemes, dont Kubio et Colibri. Ces extensions affichent le message sans le filtrer (faille XSS) : le script s'exécute dans le navigateur de l'administrateur et crée des comptes administrateurs, dont un caché par un faux plugin. Aucun fichier du site n'est modifié, ce qui rend l'attaque discrète ; la première compromission date du 6 décembre.</p>
+                            <p class="news-live__todo"><b>À faire :</b> Mettre Kubio en 2.9.5.1 ou plus, vérifier la liste des administrateurs et les plugins « mu-plugins », supprimer les comptes inconnus puis changer tous les mots de passe admin.</p>
+                            <a href="https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html" target="_blank" rel="noopener noreferrer" class="article-link">Source : The Hacker News ↗</a>
                         </div>
                     </div>
                 </article>
-                <article class="news-live__card reveal">
+                <article class="news-live__card news-live__card--hot reveal">
                     <div class="news-live__top">
-                        <span class="news-live__date">1 déc. 2026</span>
-                        <span class="news-live__target">Joomla</span>
-                        <span class="news-live__status">Correctif publié</span>
+                        <span class="news-live__date">9 déc. 2026</span>
+                        <span class="news-live__target">IIS / ASP.NET</span>
+                        <span class="news-live__status">Exploitée</span>
                     </div>
                     <div class="news-live__body">
-                        <div class="news-live__meter"><span class="news-live__score" data-count-to="9.4">9.4</span><small>CVSS</small></div>
+                        <div class="news-live__meter"><span class="news-live__score" data-count-to="9.8">9.8</span><small>CVSS</small></div>
                         <div>
-                            <p class="news-live__ref">CVE-2026-133347</p>
-                            <h3>Joomla : une faille présente depuis la version 1.5</h3>
-                            <p>Joomla a publié une mise à jour d'urgence pour une faille du cache de fichiers, présente dans le code depuis la version 1.5. Elle permet d'injecter des objets PHP et, au final, d'exécuter du code, mais l'attaquant doit déjà disposer d'un compte avec des droits élevés. Aucune exploitation n'est signalée pour le moment.</p>
-                            <p class="news-live__todo"><b>À faire :</b> Mettre à jour en Joomla 5.4.12 ou 6.2.2 ; sur une ancienne version, changer le gestionnaire de cache « File » pour un autre.</p>
-                            <a href="https://www.cyberkendra.com/2026/11/joomla-schedules-critical-security-release-for-5-4-and-6-2-on-december-1.html" target="_blank" rel="noopener noreferrer" class="article-link">Source : Cyber Kendra ↗</a>
+                            <p class="news-live__ref">CVE-2026-142748</p>
+                            <h3>NemesIIS : une seule requête pour prendre la main sur un serveur IIS</h3>
+                            <p>Surnommée NemesIIS, cette faille touche la compilation à la volée d'ASP.NET sur .NET Framework, le serveur web de Microsoft. Sans compte, un attaquant peut envoyer une requête piégée et exécuter du code sur le serveur. Une preuve de concept est publique et la CISA l'a ajoutée le 9 décembre à son catalogue des failles exploitées.</p>
+                            <p class="news-live__todo"><b>À faire :</b> Installer les mises à jour .NET Framework du 8 décembre 2026 sur les serveurs IIS (en priorité ceux exposés sur Internet), puis redémarrer.</p>
+                            <a href="https://www.tuskira.ai/advisories/cve-2026-142748" target="_blank" rel="noopener noreferrer" class="article-link">Source : Tuskira ↗</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="news-live__card news-live__card--hot reveal">
+                    <div class="news-live__top">
+                        <span class="news-live__date">7 déc. 2026</span>
+                        <span class="news-live__target">Exchange (OWA)</span>
+                        <span class="news-live__status">Exploitée</span>
+                    </div>
+                    <div class="news-live__body">
+                        <div class="news-live__meter"><span class="news-live__score news-live__score--na">—</span><small>CVSS</small></div>
+                        <div>
+                            <p class="news-live__ref">CVE-2026-145693</p>
+                            <h3>Outlook Web Access : un simple e-mail pour lancer une attaque XSS</h3>
+                            <p>Le CERT-FR a publié une alerte (CERTFR-2026-ALE-019) sur une faille du webmail d'Exchange Server. Il suffit qu'un utilisateur ouvre un e-mail piégé dans OWA pour qu'un script malveillant s'exécute et contourne des protections. Microsoft confirme des attaques, mais aucun correctif définitif n'est encore sorti.</p>
+                            <p class="news-live__todo"><b>À faire :</b> Vérifier que le service de mitigation d'urgence d'Exchange est actif (script fourni par Microsoft) et installer le correctif dès sa sortie.</p>
+                            <a href="https://www.defconlevel.com/alert/2026-12-07-cert-fr-microsoft-exchange-server-subscription-edition-rtm-vulnerability-under-active-exploitation" target="_blank" rel="noopener noreferrer" class="article-link">Source : alerte CERT-FR (via DefConLevel) ↗</a>
                         </div>
                     </div>
                 </article>
