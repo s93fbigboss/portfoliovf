@@ -276,3 +276,11 @@ body.page-profil .objective-card {
         min-width: 110px;
     }
 }
+
+/* Boutons CV sous la présentation */
+.profile-cv {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 26px;
+}
