@@ -2999,3 +2999,14 @@ a.ts-print {
 @media print {
     .ts-buttons { display: none !important; }
 }
+
+/* Certifications : 3 cartes côte à côte */
+.sk-subs--3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 900px) {
+    .sk-subs--3 {
+        grid-template-columns: 1fr;
+    }
+}
