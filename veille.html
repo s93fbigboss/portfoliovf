@@ -684,11 +684,45 @@
             </div>
 
             <!-- ACTUALITES:START -->
-            <p class="news-live__updated">Dernière mise à jour : <time datetime="2026-12-10">jeudi 10 décembre 2026</time></p>
+            <p class="news-live__updated">Dernière mise à jour : <time datetime="2026-12-17">jeudi 17 décembre 2026</time></p>
             <div class="news-live__list">
+                <article class="news-live__card reveal">
+                    <div class="news-live__top">
+                        <span class="news-live__date">16 déc. 2026</span>
+                        <span class="news-live__target">PHP</span>
+                        <span class="news-live__status">Correctif annoncé</span>
+                    </div>
+                    <div class="news-live__body">
+                        <div class="news-live__meter"><span class="news-live__score news-live__score--na">—</span><small>CVSS</small></div>
+                        <div>
+                            <p class="news-live__ref">CVE non encore publiées</p>
+                            <h3>PHP annonce des correctifs « critiques » pour le 17 décembre</h3>
+                            <p>L'équipe sécurité de PHP a prévenu sur php.net que de nouvelles versions sortiraient le 17 décembre 2026, entre 14 h et 14 h 30 UTC, pour toutes les branches maintenues (8.2 à 8.6). La gravité maximale est « critique », mais les failles les plus graves ne touchent que des configurations non standard. Deux mois après PHP2Shell (corrigée le 21 octobre), c'est un nouveau rappel : PHP lui-même doit être mis à jour, pas seulement le site.</p>
+                            <p class="news-live__todo"><b>À faire :</b> Prévoir la mise à jour de PHP dès la sortie des nouvelles versions, lire le détail des failles publié avec elles et vérifier que les correctifs PHP2Shell d'octobre sont déjà installés.</p>
+                            <a href="https://www.php.net/archive/2026.php" target="_blank" rel="noopener noreferrer" class="article-link">Source : php.net ↗</a>
+                        </div>
+                    </div>
+                </article>
                 <article class="news-live__card news-live__card--hot reveal">
                     <div class="news-live__top">
-                        <span class="news-live__date">9 déc. 2026</span>
+                        <span class="news-live__date">16 déc. 2026</span>
+                        <span class="news-live__target">ADOdb (PHP)</span>
+                        <span class="news-live__status">Exploitée</span>
+                    </div>
+                    <div class="news-live__body">
+                        <div class="news-live__meter"><span class="news-live__score" data-count-to="10.0">10.0</span><small>CVSS</small></div>
+                        <div>
+                            <p class="news-live__ref">CVE-2025-46337</p>
+                            <h3>ADOdb : une injection SQL notée 10/10 désormais exploitée</h3>
+                            <p>ADOdb est une bibliothèque PHP très utilisée pour dialoguer avec les bases de données. Avec PostgreSQL, une fonction échappe mal les données reçues : un attaquant peut glisser ses propres requêtes SQL (injection SQL). Corrigée depuis 2025, la faille a été ajoutée le 16 décembre 2026 au catalogue CISA des failles activement exploitées, preuve que de nombreux sites n'ont jamais été mis à jour.</p>
+                            <p class="news-live__todo"><b>À faire :</b> Passer ADOdb en version 5.22.9 ou plus (via Composer ou les paquets du système) et ne jamais transmettre une donnée saisie par l'utilisateur sans la valider.</p>
+                            <a href="https://securityonline.info/cisa-kev-catalog-22-exploited-flaws-cisco-sap-fortiweb/" target="_blank" rel="noopener noreferrer" class="article-link">Source : SecurityOnline ↗</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="news-live__card news-live__card--hot reveal">
+                    <div class="news-live__top">
+                        <span class="news-live__date">14 déc. 2026</span>
                         <span class="news-live__target">WordPress</span>
                         <span class="news-live__status">Exploitée</span>
                     </div>
@@ -696,44 +730,27 @@
                         <div class="news-live__meter"><span class="news-live__score news-live__score--na">—</span><small>CVSS</small></div>
                         <div>
                             <p class="news-live__ref">CVE non attribuée</p>
-                            <h3>Kubio et 7 extensions : des comptes admin cachés via les notifications</h3>
-                            <p>Des pirates ont piégé le flux de notifications utilisé par huit extensions WordPress liées à ExtendThemes, dont Kubio et Colibri. Ces extensions affichent le message sans le filtrer (faille XSS) : le script s'exécute dans le navigateur de l'administrateur et crée des comptes administrateurs, dont un caché par un faux plugin. Aucun fichier du site n'est modifié, ce qui rend l'attaque discrète ; la première compromission date du 6 décembre.</p>
-                            <p class="news-live__todo"><b>À faire :</b> Mettre Kubio en 2.9.5.1 ou plus, vérifier la liste des administrateurs et les plugins « mu-plugins », supprimer les comptes inconnus puis changer tous les mots de passe admin.</p>
-                            <a href="https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html" target="_blank" rel="noopener noreferrer" class="article-link">Source : The Hacker News ↗</a>
+                            <h3>Popup Maker : le flux de notifications piraté pour installer une porte dérobée</h3>
+                            <p>Une semaine après Kubio, des pirates ont injecté une fausse notification dans le flux de l'extension Popup Maker (environ 600 000 installations). Quand un administrateur ouvrait son tableau de bord, un script installait en douce une fausse extension « WP Uploads Manager » qui crée des admins cachés et vole les identifiants. Les versions 1.17.1 à 1.24.0 sont touchées, soit près de 300 000 sites encore exposés.</p>
+                            <p class="news-live__todo"><b>À faire :</b> Mettre Popup Maker en 1.25.0 sans passer par le tableau de bord (WP-CLI ou FTP), puis chercher les comptes admin et fichiers PHP inconnus, et changer tous les mots de passe.</p>
+                            <a href="https://bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites" target="_blank" rel="noopener noreferrer" class="article-link">Source : BleepingComputer ↗</a>
                         </div>
                     </div>
                 </article>
                 <article class="news-live__card news-live__card--hot reveal">
                     <div class="news-live__top">
-                        <span class="news-live__date">9 déc. 2026</span>
-                        <span class="news-live__target">IIS / ASP.NET</span>
+                        <span class="news-live__date">16 déc. 2026</span>
+                        <span class="news-live__target">Next.js</span>
                         <span class="news-live__status">Exploitée</span>
                     </div>
                     <div class="news-live__body">
-                        <div class="news-live__meter"><span class="news-live__score" data-count-to="9.8">9.8</span><small>CVSS</small></div>
+                        <div class="news-live__meter"><span class="news-live__score" data-count-to="9.1">9.1</span><small>CVSS</small></div>
                         <div>
-                            <p class="news-live__ref">CVE-2026-142748</p>
-                            <h3>NemesIIS : une seule requête pour prendre la main sur un serveur IIS</h3>
-                            <p>Surnommée NemesIIS, cette faille touche la compilation à la volée d'ASP.NET sur .NET Framework, le serveur web de Microsoft. Sans compte, un attaquant peut envoyer une requête piégée et exécuter du code sur le serveur. Une preuve de concept est publique et la CISA l'a ajoutée le 9 décembre à son catalogue des failles exploitées.</p>
-                            <p class="news-live__todo"><b>À faire :</b> Installer les mises à jour .NET Framework du 8 décembre 2026 sur les serveurs IIS (en priorité ceux exposés sur Internet), puis redémarrer.</p>
-                            <a href="https://www.tuskira.ai/advisories/cve-2026-142748" target="_blank" rel="noopener noreferrer" class="article-link">Source : Tuskira ↗</a>
-                        </div>
-                    </div>
-                </article>
-                <article class="news-live__card news-live__card--hot reveal">
-                    <div class="news-live__top">
-                        <span class="news-live__date">7 déc. 2026</span>
-                        <span class="news-live__target">Exchange (OWA)</span>
-                        <span class="news-live__status">Exploitée</span>
-                    </div>
-                    <div class="news-live__body">
-                        <div class="news-live__meter"><span class="news-live__score news-live__score--na">—</span><small>CVSS</small></div>
-                        <div>
-                            <p class="news-live__ref">CVE-2026-145693</p>
-                            <h3>Outlook Web Access : un simple e-mail pour lancer une attaque XSS</h3>
-                            <p>Le CERT-FR a publié une alerte (CERTFR-2026-ALE-019) sur une faille du webmail d'Exchange Server. Il suffit qu'un utilisateur ouvre un e-mail piégé dans OWA pour qu'un script malveillant s'exécute et contourne des protections. Microsoft confirme des attaques, mais aucun correctif définitif n'est encore sorti.</p>
-                            <p class="news-live__todo"><b>À faire :</b> Vérifier que le service de mitigation d'urgence d'Exchange est actif (script fourni par Microsoft) et installer le correctif dès sa sortie.</p>
-                            <a href="https://www.defconlevel.com/alert/2026-12-07-cert-fr-microsoft-exchange-server-subscription-edition-rtm-vulnerability-under-active-exploitation" target="_blank" rel="noopener noreferrer" class="article-link">Source : alerte CERT-FR (via DefConLevel) ↗</a>
+                            <p class="news-live__ref">CVE-2025-29927</p>
+                            <h3>Next.js : contourner la page de connexion avec un simple en-tête</h3>
+                            <p>Dans ce framework web très populaire, le « middleware » sert souvent à vérifier qu'un visiteur est connecté. En ajoutant un en-tête HTTP particulier à sa requête, un attaquant peut faire sauter cette vérification et accéder aux pages protégées. La CISA l'a ajoutée le 16 décembre 2026 à sa liste des failles exploitées.</p>
+                            <p class="news-live__todo"><b>À faire :</b> Mettre Next.js à jour ; en attendant, bloquer l'en-tête x-middleware-subrequest sur le pare-feu ou le reverse proxy, et ne pas confier toute l'authentification au seul middleware.</p>
+                            <a href="https://securityonline.info/cisa-kev-catalog-22-exploited-flaws-cisco-sap-fortiweb/" target="_blank" rel="noopener noreferrer" class="article-link">Source : SecurityOnline ↗</a>
                         </div>
                     </div>
                 </article>
