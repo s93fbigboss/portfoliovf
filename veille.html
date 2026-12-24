@@ -684,73 +684,73 @@
             </div>
 
             <!-- ACTUALITES:START -->
-            <p class="news-live__updated">Dernière mise à jour : <time datetime="2026-12-17">jeudi 17 décembre 2026</time></p>
+            <p class="news-live__updated">Dernière mise à jour : <time datetime="2026-12-24">jeudi 24 décembre 2026</time></p>
             <div class="news-live__list">
                 <article class="news-live__card reveal">
                     <div class="news-live__top">
-                        <span class="news-live__date">16 déc. 2026</span>
+                        <span class="news-live__date">17 déc. 2026</span>
                         <span class="news-live__target">PHP</span>
-                        <span class="news-live__status">Correctif annoncé</span>
+                        <span class="news-live__status">Correctif publié</span>
                     </div>
                     <div class="news-live__body">
-                        <div class="news-live__meter"><span class="news-live__score news-live__score--na">—</span><small>CVSS</small></div>
+                        <div class="news-live__meter"><span class="news-live__score" data-count-to="9.3">9.3</span><small>CVSS</small></div>
                         <div>
-                            <p class="news-live__ref">CVE non encore publiées</p>
-                            <h3>PHP annonce des correctifs « critiques » pour le 17 décembre</h3>
-                            <p>L'équipe sécurité de PHP a prévenu sur php.net que de nouvelles versions sortiraient le 17 décembre 2026, entre 14 h et 14 h 30 UTC, pour toutes les branches maintenues (8.2 à 8.6). La gravité maximale est « critique », mais les failles les plus graves ne touchent que des configurations non standard. Deux mois après PHP2Shell (corrigée le 21 octobre), c'est un nouveau rappel : PHP lui-même doit être mis à jour, pas seulement le site.</p>
-                            <p class="news-live__todo"><b>À faire :</b> Prévoir la mise à jour de PHP dès la sortie des nouvelles versions, lire le détail des failles publié avec elles et vérifier que les correctifs PHP2Shell d'octobre sont déjà installés.</p>
-                            <a href="https://www.php.net/archive/2026.php" target="_blank" rel="noopener noreferrer" class="article-link">Source : php.net ↗</a>
+                            <p class="news-live__ref">CVE-2026-151070, CVE-2026-151113, CVE-2026-150630…</p>
+                            <h3>PHP corrige cinq failles critiques dans les versions 8.2 à 8.6</h3>
+                            <p>Comme annoncé la semaine dernière, PHP a publié les versions 8.2.37, 8.3.38, 8.4.29, 8.5.14 et 8.6.1, qui corrigent 15 failles dont 5 critiques. Deux touchent le module Apache (mod_php) et peuvent aller jusqu'à l'exécution de code ; une autre permet une injection SQL quand la connexion MySQL utilise l'encodage GB18030. Aucune attaque n'est signalée pour l'instant, mais après PHP2Shell c'est la preuve qu'il faut suivre de près les mises à jour de PHP lui-même.</p>
+                            <p class="news-live__todo"><b>À faire :</b> Installer la nouvelle version de PHP de sa branche (en priorité sur les serveurs en mod_php) puis redémarrer Apache ou PHP-FPM, utiliser l'encodage utf8mb4 et les requêtes préparées, et abandonner PHP 8.1 qui n'est plus corrigé.</p>
+                            <a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6" target="_blank" rel="noopener noreferrer" class="article-link">Source : Le Monde Informatique ↗</a>
                         </div>
                     </div>
                 </article>
                 <article class="news-live__card news-live__card--hot reveal">
                     <div class="news-live__top">
-                        <span class="news-live__date">16 déc. 2026</span>
-                        <span class="news-live__target">ADOdb (PHP)</span>
+                        <span class="news-live__date">23 déc. 2026</span>
+                        <span class="news-live__target">Movable Type</span>
                         <span class="news-live__status">Exploitée</span>
                     </div>
                     <div class="news-live__body">
-                        <div class="news-live__meter"><span class="news-live__score" data-count-to="10.0">10.0</span><small>CVSS</small></div>
+                        <div class="news-live__meter"><span class="news-live__score" data-count-to="9.8">9.8</span><small>CVSS</small></div>
                         <div>
-                            <p class="news-live__ref">CVE-2025-46337</p>
-                            <h3>ADOdb : une injection SQL notée 10/10 désormais exploitée</h3>
-                            <p>ADOdb est une bibliothèque PHP très utilisée pour dialoguer avec les bases de données. Avec PostgreSQL, une fonction échappe mal les données reçues : un attaquant peut glisser ses propres requêtes SQL (injection SQL). Corrigée depuis 2025, la faille a été ajoutée le 16 décembre 2026 au catalogue CISA des failles activement exploitées, preuve que de nombreux sites n'ont jamais été mis à jour.</p>
-                            <p class="news-live__todo"><b>À faire :</b> Passer ADOdb en version 5.22.9 ou plus (via Composer ou les paquets du système) et ne jamais transmettre une donnée saisie par l'utilisateur sans la valider.</p>
-                            <a href="https://securityonline.info/cisa-kev-catalog-22-exploited-flaws-cisco-sap-fortiweb/" target="_blank" rel="noopener noreferrer" class="article-link">Source : SecurityOnline ↗</a>
+                            <p class="news-live__ref">CVE-2026-125615</p>
+                            <h3>Movable Type : l'assistant d'installation laisse exécuter des commandes</h3>
+                            <p>Dans ce CMS de blog, le script d'installation mt-wizard.cgi ne filtre pas correctement ce qu'on lui envoie : une seule requête, sans être connecté, suffit pour lancer des commandes sur le serveur (injection de commandes). La faille, corrigée début décembre, a été ajoutée le 23 décembre au catalogue CISA des failles exploitées. L'éditeur a aussi publié le 22 décembre de nouvelles versions pour une seconde faille exploitée.</p>
+                            <p class="news-live__todo"><b>À faire :</b> Passer en 9.3.3, 9.0.13 ou 8.8.9, bloquer l'accès à mt-wizard.cgi sur le serveur web une fois le site installé, et vérifier les journaux en cas d'exposition.</p>
+                            <a href="https://tech-insider.org/movable-type-cve-2026-125615-cisa-kev-22-days-after-fix-cvss-9-8" target="_blank" rel="noopener noreferrer" class="article-link">Source : Tech Insider ↗</a>
                         </div>
                     </div>
                 </article>
                 <article class="news-live__card news-live__card--hot reveal">
                     <div class="news-live__top">
-                        <span class="news-live__date">14 déc. 2026</span>
-                        <span class="news-live__target">WordPress</span>
+                        <span class="news-live__date">15 déc. 2026</span>
+                        <span class="news-live__target">IIS / ASP.NET</span>
                         <span class="news-live__status">Exploitée</span>
                     </div>
                     <div class="news-live__body">
-                        <div class="news-live__meter"><span class="news-live__score news-live__score--na">—</span><small>CVSS</small></div>
+                        <div class="news-live__meter"><span class="news-live__score" data-count-to="9.8">9.8</span><small>CVSS</small></div>
                         <div>
-                            <p class="news-live__ref">CVE non attribuée</p>
-                            <h3>Popup Maker : le flux de notifications piraté pour installer une porte dérobée</h3>
-                            <p>Une semaine après Kubio, des pirates ont injecté une fausse notification dans le flux de l'extension Popup Maker (environ 600 000 installations). Quand un administrateur ouvrait son tableau de bord, un script installait en douce une fausse extension « WP Uploads Manager » qui crée des admins cachés et vole les identifiants. Les versions 1.17.1 à 1.24.0 sont touchées, soit près de 300 000 sites encore exposés.</p>
-                            <p class="news-live__todo"><b>À faire :</b> Mettre Popup Maker en 1.25.0 sans passer par le tableau de bord (WP-CLI ou FTP), puis chercher les comptes admin et fichiers PHP inconnus, et changer tous les mots de passe.</p>
-                            <a href="https://bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites" target="_blank" rel="noopener noreferrer" class="article-link">Source : BleepingComputer ↗</a>
+                            <p class="news-live__ref">CVE-2026-142748</p>
+                            <h3>« NemesIIS » : un ver se propage tout seul sur les serveurs IIS</h3>
+                            <p>Une faille d'ASP.NET permet d'exécuter du code sur un serveur web IIS sans authentification. Un ver baptisé NemesIIS Autohunt scanne Internet (ports 80 et 443), repère les serveurs IIS vulnérables et les infecte automatiquement, souvent pour installer des mineurs de cryptomonnaie. Plusieurs milliers de serveurs ont déjà été compromis.</p>
+                            <p class="news-live__todo"><b>À faire :</b> Appliquer les mises à jour Microsoft de décembre 2026 et redémarrer, conserver les journaux IIS, chercher d'éventuels web shells et changer les mots de passe en cas de doute.</p>
+                            <a href="https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html" target="_blank" rel="noopener noreferrer" class="article-link">Source : The Hacker News ↗</a>
                         </div>
                     </div>
                 </article>
                 <article class="news-live__card news-live__card--hot reveal">
                     <div class="news-live__top">
-                        <span class="news-live__date">16 déc. 2026</span>
-                        <span class="news-live__target">Next.js</span>
+                        <span class="news-live__date">17 déc. 2026</span>
+                        <span class="news-live__target">Drupal</span>
                         <span class="news-live__status">Exploitée</span>
                     </div>
                     <div class="news-live__body">
-                        <div class="news-live__meter"><span class="news-live__score" data-count-to="9.1">9.1</span><small>CVSS</small></div>
+                        <div class="news-live__meter"><span class="news-live__score" data-count-to="5.3">5.3</span><small>CVSS</small></div>
                         <div>
-                            <p class="news-live__ref">CVE-2025-29927</p>
-                            <h3>Next.js : contourner la page de connexion avec un simple en-tête</h3>
-                            <p>Dans ce framework web très populaire, le « middleware » sert souvent à vérifier qu'un visiteur est connecté. En ajoutant un en-tête HTTP particulier à sa requête, un attaquant peut faire sauter cette vérification et accéder aux pages protégées. La CISA l'a ajoutée le 16 décembre 2026 à sa liste des failles exploitées.</p>
-                            <p class="news-live__todo"><b>À faire :</b> Mettre Next.js à jour ; en attendant, bloquer l'en-tête x-middleware-subrequest sur le pare-feu ou le reverse proxy, et ne pas confier toute l'authentification au seul middleware.</p>
-                            <a href="https://securityonline.info/cisa-kev-catalog-22-exploited-flaws-cisco-sap-fortiweb/" target="_blank" rel="noopener noreferrer" class="article-link">Source : SecurityOnline ↗</a>
+                            <p class="news-live__ref">CVE-2026-154269</p>
+                            <h3>Drupal : le module JSON:API laisse fuiter des données protégées</h3>
+                            <p>Le module JSON:API du cœur de Drupal oublie de vérifier certaines autorisations : un visiteur non connecté peut lire des informations qui devraient rester privées (contrôle d'accès défaillant). Le score est moyen, mais Drupal confirme des attaques et la CISA l'a ajoutée le 17 décembre à son catalogue. Bon exemple pour l'oral : une faille « moyenne » peut être exploitée.</p>
+                            <p class="news-live__todo"><b>À faire :</b> Installer les dernières mises à jour de sécurité du cœur Drupal, désactiver JSON:API (et GraphQL) s'ils ne servent pas, et vérifier les droits d'accès des contenus.</p>
+                            <a href="https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html" target="_blank" rel="noopener noreferrer" class="article-link">Source : The Hacker News ↗</a>
                         </div>
                     </div>
                 </article>
